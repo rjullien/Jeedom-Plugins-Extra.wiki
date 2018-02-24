@@ -1,0 +1,134 @@
+## Voici une feuille de route de la Team :
+
+Une fois tous les points traités, la Team pourra naître officiellement.
+ 
+### 1 - Présentation des membres
+
+* [ ] Wifsimster
+* [ ] redbug26
+* [ ] batiot
+* [ ] melankh
+* [X] guenneguezt
+* [ ] frederic34
+* [ ] slobberbone
+* [ ] ColonelMoutarde
+* [X] byackee
+* [ ] mika-nt28
+* [ ] bobox59
+* [ ] Turgon37
+* [ ] virux54
+* [X] ticed35
+* [ ] abarrau
+* [ ] cazeaux
+* [ ] Ethal
+* [X] cyrilphoenix71
+* [ ] fairecasoimeme
+* [ ] greenskii
+* [ ] Anakins
+* [ ] jmz84
+* [ ] domotruc
+* [X] DanoneKiD
+* [X] damien916
+
+### 2 - Présentation des plugins
+
+* [X] fbbot 
+* [X] pulseaudio
+* [X] AndroidRemoteControl
+* [X] Opening
+* [X] ethalsurveillance
+* [X] teleinfo
+* [X] SNMP
+* [X] sony-bravia
+* [ ] fbxHid
+* [X] ecodevice
+* [ ] jeebike
+* [X] worxlandroid
+* [X] RTSP
+* [X] WES
+* [ ] Neuronal
+* [ ] DirectEnergie
+* [ ] jeeWunderlist
+* [ ] freeCrystal
+* [X] xplanet
+* [X] yanahaavr
+* [ ] voletProp
+* [ ] FreeboxOs
+* [X] ipx800v2
+* [X] ipx800
+* [X] bornetenda
+* [X] veolia_eau
+* [X] caldav
+* [X] ftpd
+* [X] livebox
+* [X] ping
+* [X] qualiteair
+* [X] publiemeteo
+* [X] husqvarna
+* [X] ozw672
+* [X] SoundLevel
+
+### 3 - Site de la Team
+
+* [X] Site en place et aux couleurs Team
+* [X] Onglet Accueil finalisé
+* [X] Onglet Wiki finalisé
+* [X] Onglet Plugins finalisé
+* [X] Onglet Chat finalisé
+* [X] Onglet Developpeurs finalisé
+* [X] Issues traités
+
+### 4 - Wiki de la Team finalisé
+
+* [ ] Présentations
+* [ ] Logiciels
+* [ ] Guides
+* [ ] Regles
+
+### 5 - Standard doc et wiki associé
+
+* [ ] Readme
+* [ ] Docs
+* [ ] Images (screenshots, configs, icones ...)
+* [ ] Plugin_info (json ...)
+
+### 6 - Standard code finalisé 
+
+* [ ] .editorconfig
+* [ ] Branches Git
+* [ ] Regles de nommages
+
+### 7 - plugin template finalisé
+
+### 8 - Tête de pont
+
+* [ ] Version 1 stable de AndroidRC
+* [ ] Version 1 stable de Opening
+
+### 9 - Naissance
+
+* [ ] Communication officielle sur le forum Jeedom avec demmande d'article sur le Blog
+* [ ] Publication AndroidRC
+* [ ] Publication Opening
+
+### 10 - Adolescence
+
+* [ ] Migration de plugins 1 a 1 au standard et couleur de la Team avec Communicationà chaque fois
+* [ ] Version 2 stable de AndroidRC avec le Toaster
+
+
+## Issues à créer (1 / plugin soit 36 dont template) à regrouper dans 1 project avec le même texte
+
+***
+
+**Titre**
+
+???
+
+**1er commentaire**
+
+descriptif, wikis ...
+
+**Labels**
+
+Standardisation
