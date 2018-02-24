@@ -183,7 +183,7 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 * [Dons et/ou Fanta](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7BBF45ZDD9Y8L)
 
 ***
-# rene.jullien
+# rjullien
 
 <img src="https://avatars2.githubusercontent.com/u/22872207?s=400&v=4" align="right" width="100" height="100" />
 
