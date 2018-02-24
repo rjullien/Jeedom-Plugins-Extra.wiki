@@ -192,10 +192,10 @@ Leurs plugins sont [ici](https://github.com/Jeedom-Plugins-Extra/Jeedom-Plugins-
 * Job : **Responsable des outils pour les developeurs dans une societé de development de solutions informatiques**
 * Matos : **serveur Jeedom sous RPI3 et RPI0, ZWave, RFlink, Bluetooth, Xiaomi Gateway, Philips Hue, Netatmo, NAS Synology DS212, Opensprinkler, Alexa**
 ***
-* En 2 mots : Passioné de nouvelles technos, Maison domotisé avec TTS, Alexa, Netatmo, Philips Hue, Fibaro et bien sur Jeedom pour controler tout ca  ****
-* Citation favorite : la confiance n'exclu pas le controle ****
+* En 2 mots : **Passioné de nouvelles technos, Maison domotisé avec TTS, Alexa, Netatmo, Philips Hue, Fibaro et bien sur Jeedom pour controler tout ca**
+* Citation favorite : **la confiance n'exclu pas le controle**
 ***
-* Plugins developpés : **[MiFlora](https://github.com/rjullien/jeedom_MiFlora),
+* Plugins developpés : **[MiFlora](https://github.com/rjullien/jeedom_MiFlora)**
 * Participations : **Veolia Eau, pool, Horoscope**
 ***
 * Liens : [Forum Jeedom](https://www.jeedom.com/forum/memberlist.php?mode=viewprofile&u=2504) - [Github](https://github.com/rjullien)
